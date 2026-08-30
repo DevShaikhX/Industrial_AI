@@ -356,3 +356,9 @@
 [2026-08-30 12:26:54,806] [INFO] [AnomalyDetector]: Anomaly detection complete. Total anomalies detected: 5
 [2026-08-30 12:36:06,057] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\machines.csv
 [2026-08-30 12:36:11,478] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\machines.csv
+[2026-08-30 12:36:59,147] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\machines.csv
+[2026-08-30 12:43:40,845] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\machines.csv
+[2026-08-30 12:43:40,850] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\sensor_readings.csv
+[2026-08-30 12:44:19,579] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\machines.csv
+[2026-08-30 12:44:19,586] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\sensor_readings.csv
+[2026-08-30 12:44:46,650] [INFO] [DataLoader]: Loading raw CSV dataset: C:\Users\DELL\Desktop\IndustrialAI\data\raw\machines.csv
